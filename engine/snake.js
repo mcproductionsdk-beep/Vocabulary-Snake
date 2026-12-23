@@ -15,10 +15,10 @@ function hud(){E("score").textContent=score;E("lives").textContent="❤".repeat(
 /* Food cards are full collision targets; placement reserves their entire visual footprint. */
 function foodGeometry(f){
  var cw=W/COLS,ch=H/ROWS,x=(f.x+.5)*cw,y=(f.y+.5)*ch;
- var font=Math.max(10,Math.min(17,W*.029,H*.029));
+ var font=Math.max(12,Math.min(20,W*.034,H*.034));
  ctx.font="900 "+font+"px Courier New";
  var measured=ctx.measureText(f.pair.target).width+18;
- var width=Math.min(Math.max(68,measured),W*.43),height=Math.max(27,Math.min(34,H*.055));
+ var width=Math.min(Math.max(68,measured),W*.43),height=Math.max(29,Math.min(38,H*.061));
  return{x:x-width/2,y:y-height/2,w:width,h:height,font:font};
 }
 function intersects(a,b,gap){
